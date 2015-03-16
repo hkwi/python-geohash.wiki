@@ -1,6 +1,6 @@
 summary Grid mesh code overview.
 
-Japan's government utilize [grid square mesh code](http://www.stat.go.jp/data/mesh/) for census and other purposes. The specificateion is documented as JIS C 6304, and revised to JIS X 0410. NTT DoCoMo use modified version of that grid code for [Open i-Area in Japan](http://www.nttdocomo.co.jp/service/imode/make/content/iarea/domestic/index.html).
+Japan's government utilize [grid square mesh code](http://www.stat.go.jp/data/mesh/) for census and other purposes. The specificateion is documented as JIS C 6304, and revised to JIS X 0410. NTT DoCoMo use modified version of that grid code for [Open i-Area](https://www.nttdocomo.co.jp/service/developer/make/content/iarea/index.html).
 
 The code is intended to use in Japan, and the expression supports only between latitude between 0--66 degree and longitude between 100--180 degree.
 
