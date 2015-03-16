@@ -1,5 +1,3 @@
-#summary tips
-
 Precision
 =========
 Most computers calculate floating point numbers in 'float' or 'double' as defined in [IEEE_754](http://en.wikipedia.org/wiki/IEEE_754-2008). If your system use double, maximum geohash length is 22. Longer geohash might be rounded when calculating in 'double'. With 'float', use 10 chars. Python use 'double' for the representation of float(), so you may set precision at most 22 chars.
