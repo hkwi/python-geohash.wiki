@@ -2,7 +2,7 @@ Geohash is a string representation of two dimensional geometric coordinates. Thi
 
 [Quadtree](http://en.wikipedia.org/wiki/Quadtree) can be used to construct a string representation. In this library, 0 for SW(South-West), 1 for SE, 2 for NW and 3 for NE.
 
-Grid Square Code (JIS X 0410, search it in [JIS database](http://www.jisc.go.jp/app/JPS/JPSO0020.html)) is also a string representation of geometric coordinates. That grid code is utilized by [Japan's government](http://www.stat.go.jp/data/mesh/). NTT DoCoMo use [modified version](https://www.nttdocomo.co.jp/service/developer/make/content/iarea/index.html) of that grid code.
+Grid Square Code (JIS X 0410, search it in [JIS database](http://www.jisc.go.jp/pdfa2/PDFView/ShowPDF/OwAAAKvAxYAL27x9-bZ5)) is also a string representation of geometric coordinates. That grid code is utilized by [Japan's government](http://www.stat.go.jp/data/mesh/). NTT DoCoMo use [modified version](https://www.nttdocomo.co.jp/service/developer/make/content/iarea/index.html) of that grid code.
 
 This project will maintain fast, accurate geohash, quadhash and grid code python library.
 
